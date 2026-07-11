@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Medicine Agent Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>💊 AI Medicine Reminder</h1>
+        <p>Intelligent health tracking & schedule agent.</p>
+    </header>
+
+    <!-- AI Agent Section -->
+    <section class="card ai-section">
+        <h3>🤖 AI Health Assistant</h3>
+        <div id="aiChatWindow" class="chat-window">
+            <p class="ai-msg">Hello! I am your AI Agent. Type <b>"Remind me [medicine] at [time]"</b> or ask <b>"What's next?"</b></p>
+        </div>
+        <div class="ai-input-group">
+            <input type="text" id="aiInput" placeholder="e.g. Remind me Vitamin at 10am">
+            <button id="aiSendBtn">Ask Agent</button>
+        </div>
+    </section>
+
+    <!-- Manual Add Section -->
+    <section class="card">
+        <h3>Add Medication Manually</h3>
+        <div class="form-group">
+            <div class="input-box">
+                <label>Name</label>
+                <input type="text" id="medName" placeholder="Medicine Name">
+            </div>
+            <div class="input-box">
+                <label>Date</label>
+                <input type="date" id="medDate">
+            </div>
+            <div class="input-box">
+                <label>Time</label>
+                <input type="time" id="medTime">
+            </div>
+            <div class="input-box">
+                <label>Pill Image</label>
+                <input type="file" id="medImg" accept="image/*">
+            </div>
+            <button class="btn-add" id="addBtn">Add to Schedule</button>
+        </div>
+    </section>
+
+    <h2>Your Schedule</h2>
+    <div id="dashboard" class="dashboard"></div>
+
+    <section class="history-section">
+        <h2>Activity History</h2>
+        <div class="card">
+            <ul id="historyList" class="history-list"></ul>
+            <button id="clearHistoryBtn" class="btn-clear">🗑️ Clear History</button>
+        </div>
+    </section>
+</div>
+
+<!-- Alarm Audio -->
+<audio id="alarmSound" src="medicine_audio.mpeg" preload="auto" loop></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
